@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="236" viewBox="0 0 400 236" role="img" aria-label="Shipped">
+<style>
+  .title { font: 700 16px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill: #046070; }
+  .sub { font: 500 11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; fill: #5C5C72; letter-spacing: 0.6px; }
+  .label { font: 500 14px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill: #14141C; }
+  .pct { font: 500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; fill: #5C5C72; }
+  .big { font: 750 28px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill: #14141C; }
+  .small { font: 500 14px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill: #5C5C72; }
+</style>
+<rect width="400" height="236" rx="16" fill="#F6F7FB"/>
+<rect x="0.5" y="0.5" width="399" height="235" rx="16" fill="none" stroke="#E2E3EE"/>
+<text x="22" y="34" class="title">Shipped</text>
+<text x="378" y="33" class="sub" text-anchor="end">INDIE · SINCE 2020</text>
+<rect x="22" y="60" width="3" height="24" rx="1.5" fill="#007C91"/><text x="96" y="80" class="big" text-anchor="end">2</text><text x="112" y="80" class="small">apps live in the App Store</text><rect x="22" y="100" width="3" height="24" rx="1.5" fill="#E21878"/><text x="96" y="120" class="big" text-anchor="end">174</text><text x="112" y="120" class="small">countries reached</text><rect x="22" y="140" width="3" height="24" rx="1.5" fill="#E21878"/><text x="96" y="160" class="big" text-anchor="end">396</text><text x="112" y="160" class="small">commits</text><rect x="22" y="180" width="3" height="24" rx="1.5" fill="#007C91"/><text x="96" y="200" class="big" text-anchor="end">10</text><text x="112" y="200" class="small">repos</text>
+</svg>
